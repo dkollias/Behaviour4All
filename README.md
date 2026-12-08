@@ -24,34 +24,11 @@ The framework is built around 3 principled components. Task-specific supervision
 
 ## Method at a Glance 🧠
 
-TBD
+It will be updated
 
-## Repository Layout 🗂️
+## Repository & Environment 🗂️
 
-TBD
+It will be updated
 
-## Environment ⚙️
-
-TBD
-
-## Data Preparation ⬇️
-
-TBD
-
-## Quick Start 🚀
-
-### Training 🏋️
-
-TBD
-
-### Inference 🔍
-
-TBD
-
-## Citation 📚
-
-```bibtex
-TBA
-```
 
 
